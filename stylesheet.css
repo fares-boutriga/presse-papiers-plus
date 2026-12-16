@@ -1,0 +1,26 @@
+.pp-container { width: 396px; padding: 12px; spacing: 10px; }
+.pp-title { font-size: 19px; font-weight: bold; padding: 4px 0; }
+.pp-top, .pp-footer, .pp-list { spacing: 6px; }
+.pp-search { border-radius: 12px; padding: 10px; }
+.pp-tabs { spacing: 3px; padding: 3px; border-radius: 12px; background-color: rgba(128,128,128,0.12); }
+.pp-tab, .pp-button { padding: 7px 9px; border-radius: 9px; font-size: 13px; }
+.pp-button { background-color: rgba(128,128,128,0.14); }
+.pp-footer .pp-button { padding: 8px 10px; }
+.pp-card { border-radius: 14px; background-color: rgba(128,128,128,0.10); padding: 4px; spacing: 2px; border: 1px solid transparent; }
+.pp-card:selected { border-color: #3584e4; background-color: rgba(53,132,228,0.16); }
+.pp-body { height: 44px; padding: 5px 8px; text-align: left; border-radius: 10px; }
+.pp-content { spacing: 10px; }
+.pp-icon { width: 32px; border-radius: 9px; font-size: 19px; }
+.pp-star { color: #e99100; }
+.pp-body:hover, .pp-button:hover, .pp-body:focus, .pp-button:focus, .pp-tab:hover, .pp-tab:focus, .pp-icon:hover, .pp-icon:focus { background-color: rgba(128,128,128,0.23); }
+.pp-tab:checked { background-color: #1c5fa8; color: white; font-weight: bold; }
+.pp-hint, .pp-empty { font-size: 12px; padding: 2px 4px; }
+.pp-preview { width: 310px; padding: 16px; border-radius: 16px; background-color: #242932; color: #ffffff; box-shadow: 0 6px 20px rgba(0,0,0,0.25); }
+.pp-icon:checked { background-color: #1c5fa8; color: white; }
+.pp-actions .popup-menu-content { min-width: 166px; padding: 6px; border-radius: 15px; }
+.pp-actions .popup-menu-item { padding: 10px 14px; spacing: 12px; border-radius: 10px; }
+.pp-actions .pp-delete { color: #c12634; }
+.pp-actions .pp-delete:focus, .pp-actions .pp-delete:hover { background-color: rgba(224, 27, 36, 0.14); }
+.pp-actions.pp-dark .pp-delete { color: #ff9299; }
+.pp-icon { min-height: 34px; }
+.pp-list { padding-right: 8px; }

@@ -1,0 +1,9 @@
+{
+  "uuid": "presse-papiers-plus@clipboard-manager",
+  "name": "Presse-papiers+",
+  "description": "Historique local du presse-papiers, recherche, images et favoris.",
+  "shell-version": ["46"],
+  "settings-schema": "org.gnome.shell.extensions.presse-papiers-plus",
+  "version-name": "3.1",
+  "version": 3
+}
