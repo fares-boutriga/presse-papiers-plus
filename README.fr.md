@@ -1,25 +1,31 @@
-# Presse-papiers+ V3 — GNOME 46
+# Presse-papiers+
 
-Extension native GNOME, sans serveur ni dépendance supplémentaire.
+Retrouvez vos textes, liens et images avec **Super + V**. Cliquez sur un élément pour le coller dans le champ actif.
 
-## Installation
+**GNOME Shell 46** · **Interface en français** · [English guide](README.md)
 
-Téléchargez et décompressez le code source, puis exécutez ces commandes à la racine du projet.
+## [⬇ Télécharger Presse-papiers+ pour GNOME 46 (.zip)](https://github.com/fares-boutriga/presse-papiers-plus/releases/latest/download/presse-papiers-plus.zip)
+
+Gardez le ZIP intact. Ouvrez un terminal dans le dossier où vous avez enregistré le fichier et exécutez la commande suivante.
 
 ```bash
-zip -q presse-papiers-plus.zip extension.js history.js metadata.json stylesheet.css schemas/*.xml
 gnome-extensions install --force presse-papiers-plus.zip
 ```
 
-Déconnectez-vous puis reconnectez-vous. Si Super+V ouvre les notifications, vous pouvez modifier ce raccourci. Pour libérer ce raccourci tout en gardant Super+M pour les notifications :
+Déconnectez-vous puis reconnectez-vous. Activez **Presse-papiers+** dans l’application Extensions ou exécutez cette commande.
+
+```bash
+gnome-extensions enable presse-papiers-plus@clipboard-manager
+```
+
+## Si Super + V ouvre les notifications
+
+Utilisez l’icône du presse-papiers dans la barre du haut ou réservez **Super + M** aux notifications. Notez la valeur renvoyée par la première commande avant de la remplacer avec la seconde.
 
 ```bash
 gsettings get org.gnome.shell.keybindings toggle-message-tray
 gsettings set org.gnome.shell.keybindings toggle-message-tray "['<Super>m']"
-gnome-extensions enable presse-papiers-plus@clipboard-manager
 ```
-
-Si nécessaire, l'icône du presse-papiers dans la barre du haut permet également d'ouvrir l'historique.
 
 ## Utilisation
 
@@ -42,7 +48,6 @@ L'historique reste exclusivement sur l'ordinateur, dans un fichier privé non ch
 ```bash
 gnome-extensions disable presse-papiers-plus@clipboard-manager
 gnome-extensions uninstall presse-papiers-plus@clipboard-manager
-gsettings reset org.gnome.shell.keybindings toggle-message-tray
 ```
 
 Pour supprimer l’historique enregistré, passez en mode session avant la désinstallation.

@@ -4,6 +4,22 @@ Press **Super + V**, search your clipboard history and click an item to paste it
 
 **GNOME Shell 46** · **French interface** · [Guide en français](README.fr.md)
 
+## [⬇ Download Presse-papiers+ for GNOME 46 (.zip)](https://github.com/fares-boutriga/presse-papiers-plus/releases/latest/download/presse-papiers-plus.zip)
+
+Keep the ZIP file intact. Open a terminal in the folder where you saved it and run
+
+```bash
+gnome-extensions install --force presse-papiers-plus.zip
+```
+
+Sign out and back in, then enable **Presse-papiers+** in the Extensions app or run
+
+```bash
+gnome-extensions enable presse-papiers-plus@clipboard-manager
+```
+
+Press **Super + V** to open your history. [If notifications open instead](#if-super--v-opens-notifications), use the clipboard icon in the top bar or change the shortcut.
+
 ![Clipboard history with a context menu next to the selected item](aperçu-menu.png)
 
 ## Using the clipboard
@@ -24,22 +40,7 @@ Press **Super + V**, search your clipboard history and click an item to paste it
 
 Direct paste uses **Ctrl + V**, or **Ctrl + Shift + V** in recognized terminals such as GNOME Terminal. If your application uses a different shortcut, choose **Copier** and paste manually. The extension cancels automatic paste if the active window or clipboard contents change before the shortcut is sent.
 
-## Install from source
-
-Check your version with `gnome-shell --version`. This release targets GNOME Shell 46. Download and extract the source from **Code → Download ZIP**. Run the following commands in the project root with zip and the GNOME Extensions command-line tool.
-
-```bash
-zip -q presse-papiers-plus.zip extension.js history.js metadata.json stylesheet.css schemas/*.xml
-gnome-extensions install --force presse-papiers-plus.zip
-```
-
-Save your work, sign out and sign back in, then enable the extension.
-
-```bash
-gnome-extensions enable presse-papiers-plus@clipboard-manager
-```
-
-### If Super + V opens notifications
+## If Super + V opens notifications
 
 You can keep using the top bar icon. To use the shortcut instead, first record your current notification shortcuts, then assign notifications to **Super + M** only. The second command replaces the existing list.
 
