@@ -1,6 +1,8 @@
-# Presse-papiers+
+# Presse-papiers+ — Linux Clipboard Manager for GNOME Shell
 
-Press **Super + V**, search your clipboard history and click an item to paste it into the field you were editing. Presse-papiers+ runs inside GNOME Shell and keeps your history on your computer.
+Find a link you copied earlier, reuse a screenshot or paste a saved snippet without leaving your current app. Presse-papiers+ is a GNOME Shell extension that keeps a searchable clipboard history of text, links and images on your Linux desktop.
+
+Open the clipboard icon in the top bar, type a few words and press **Enter** to paste. Pin frequently used items, preview images on hover and pause capture before copying sensitive text.
 
 **GNOME Shell 46** · **French interface** · [Guide en français](README.fr.md)
 
@@ -18,14 +20,14 @@ Sign out and back in, then enable **Presse-papiers+** in the Extensions app or r
 gnome-extensions enable presse-papiers-plus@clipboard-manager
 ```
 
-Press **Super + V** to open your history. [If notifications open instead](#if-super--v-opens-notifications), use the clipboard icon in the top bar or change the shortcut.
+The GitHub ZIP includes **Super + V** for quick access. [If notifications open instead](#if-super--v-opens-notifications), use the clipboard icon in the top bar or change the shortcut.
 
-![Clipboard history with a context menu next to the selected item](aperçu-menu.png)
+![Presse-papiers+ on GNOME Shell showing clipboard history, search, favorites and paste actions](aperçu-menu.png)
 
 ## Using the clipboard
 
 1. Copy some text, a link or an image. Place the cursor where you want to paste.
-2. Press **Super + V** or click the clipboard icon in the top bar.
+2. Click the clipboard icon in the top bar or press **Super + V** if configured.
 3. Type to filter the current tab. Use **↑** and **↓** to move through matches, then press **Enter** or click a result.
 
 | Control | What it does |
@@ -49,6 +51,14 @@ gsettings get org.gnome.shell.keybindings toggle-message-tray
 gsettings set org.gnome.shell.keybindings toggle-message-tray "['<Super>m']"
 ```
 
+### Optional shortcut for the GNOME Extensions build
+
+The GNOME Extensions package starts with no keyboard shortcut. If **Super + V** is available, you can assign it with `dconf`.
+
+```bash
+dconf write /org/gnome/shell/extensions/presse-papiers-plus/open-history "['<Super>v']"
+```
+
 ## Privacy and storage
 
 **Saved history is unencrypted.** History is stored locally by default. Switch **Stockage** to session mode to remove the saved file and keep history in memory. Deleting the file does not guarantee secure erasure.
@@ -65,6 +75,8 @@ Run the history and terminal detection tests with GJS and validate the settings 
 gjs -m tests/history.js
 glib-compile-schemas --strict --dry-run schemas
 ```
+
+To build the GNOME Extensions submission ZIP, run `python3 package-gnome.py`. The script declares clipboard access, leaves version numbering to GNOME and removes the default shortcut in the packaged settings schema.
 
 When reporting a bug, include your GNOME Shell version, session type and steps to reproduce it. Use sample clipboard contents in screenshots.
 

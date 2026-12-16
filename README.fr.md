@@ -1,6 +1,8 @@
-# Presse-papiers+
+# Presse-papiers+ — Gestionnaire de presse-papiers Linux pour GNOME Shell
 
-Retrouvez vos textes, liens et images avec **Super + V**. Cliquez sur un élément pour le coller dans le champ actif.
+Retrouvez un lien copié hier, réutilisez une capture d’écran ou collez un extrait de texte sans quitter votre application. Cette extension GNOME Shell conserve sur votre ordinateur un historique consultable des textes, liens et images copiés.
+
+Cliquez sur l’icône du presse-papiers dans la barre du haut, tapez quelques mots puis appuyez sur **Entrée** pour coller. Le ZIP GitHub permet aussi d’ouvrir l’historique avec **Super + V**.
 
 **GNOME Shell 46** · **Interface en français** · [English guide](README.md)
 
@@ -27,9 +29,19 @@ gsettings get org.gnome.shell.keybindings toggle-message-tray
 gsettings set org.gnome.shell.keybindings toggle-message-tray "['<Super>m']"
 ```
 
+### Raccourci facultatif pour la version GNOME Extensions
+
+Le paquet destiné à GNOME Extensions ne définit aucun raccourci par défaut. Si **Super + V** est disponible, vous pouvez l’attribuer avec `dconf`.
+
+```bash
+dconf write /org/gnome/shell/extensions/presse-papiers-plus/open-history "['<Super>v']"
+```
+
 ## Utilisation
 
-- Copier du texte ou une image, puis ouvrir Super+V près du pointeur.
+![Historique du presse-papiers sous GNOME avec recherche, favoris et menu de collage](aperçu-menu.png)
+
+- Copier du texte ou une image, puis ouvrir l’historique depuis la barre du haut ou avec Super+V si le raccourci est activé.
 - Rechercher, utiliser les flèches haut/bas et Entrée, ou cliquer pour coller directement dans la fenêtre précédente. Si le focus ou le contenu du presse-papiers a changé, le collage automatique est annulé.
 - Basculer le bouton Coller/Copier pour choisir entre collage direct et copie dans le presse-papiers. Les terminaux reconnus, dont GNOME Terminal et Console, utilisent Ctrl+Maj+V. Pour les raccourcis personnalisés ou les terminaux intégrés à un éditeur, utiliser Copier.
 - Étoile pour épingler ou détacher. Effacer supprime tous les éléments non épinglés, même hors du filtre actif.
